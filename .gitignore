@@ -1,0 +1,12 @@
+# React
+frontend/node_modules/
+frontend/build/
+frontend/.env
+
+# Spring Boot
+backend/target/
+backend/.idea/
+backend/*.iml
+
+# IDE
+.vscode/
