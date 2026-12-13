@@ -5,7 +5,6 @@ A Full Stack User Management application developed using React.js for the fronte
 ## Technologies Used
 
 **Frontend**
-
 - React.js
 - JavaScript
 - HTML5
@@ -15,7 +14,6 @@ A Full Stack User Management application developed using React.js for the fronte
 - React Router DOM
 
 **Backend**
-
 - Java
 - Spring Boot
 - Spring Data JPA
@@ -44,7 +42,8 @@ FullStack_User_Management/
 │
 ├── backend/
 │   ├── src/
-│   └── pom.xml
+│   ├── pom.xml
+│   └── mvnw.cmd
 │
 └── README.md
 ```
@@ -58,11 +57,37 @@ git clone https://github.com/Madhu-Varshini-Gurram/User_Management.git
 cd User_Management
 ```
 
-### 2. Run the Backend
+### 2. Database Configuration
 
+- Make sure MySQL is installed and running.
+- Create the required database in MySQL.
+- Update the database name, username, and password in the backend's `application.properties` file.
+
+### 3. Run the Backend
+
+**Using IntelliJ IDEA:**
 - Open the backend folder in IntelliJ IDEA.
-- Configure your MySQL database and update the database credentials in `application.properties`.
-- Run the Spring Boot application.
+- Run the main Spring Boot application class.
+
+**Using Terminal (Windows):**
+
+Navigate to the backend folder:
+
+```powershell
+cd backend
+```
+
+Run the application using Maven Wrapper:
+
+```powershell
+.\mvnw.cmd spring-boot:run
+```
+
+Alternatively, if Maven is installed globally:
+
+```bash
+mvn spring-boot:run
+```
 
 Backend URL:
 
@@ -70,9 +95,13 @@ Backend URL:
 http://localhost:8080
 ```
 
-### 3. Run the Frontend
+### 4. Run the Frontend
 
-Open a terminal inside the frontend folder.
+Open a new terminal and navigate to the frontend folder:
+
+```powershell
+cd frontend
+```
 
 Install dependencies:
 
@@ -92,15 +121,26 @@ Frontend URL:
 http://localhost:3000
 ```
 
+### 5. Run Both Applications
+
+Run the backend and frontend in two separate terminals.
+
+| Application | Command | Port |
+|---|---|---|
+| Spring Boot | `.\mvnw.cmd spring-boot:run` | 8080 |
+| React | `npm start` | 3000 |
+
+**Note:** Make sure the MySQL server is running before starting the backend application.
+
 ## API Endpoints
 
-| Method | Endpoint     | Description    |
-| ------ | ------------ | -------------- |
-| POST   | `/user`      | Add a new user |
-| GET    | `/users`     | Get all users  |
-| GET    | `/user/{id}` | Get user by ID |
-| PUT    | `/user/{id}` | Update user    |
-| DELETE | `/user/{id}` | Delete user    |
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/user` | Add a new user |
+| GET | `/users` | Get all users |
+| GET | `/user/{id}` | Get user by ID |
+| PUT | `/user/{id}` | Update user |
+| DELETE | `/user/{id}` | Delete user |
 
 ## Author
 
